@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Barbearia Estação Da Vila - Login</title><link rel="stylesheet" href="css/style.css"/></head>
+<body>
+<header class="topbar"><h1>Barbearia Estação Da Vila</h1></header>
+<main class="container">
+<section class="card">
+<h2>Login</h2>
+<form id="loginForm">
+<label>Email<input id="email" type="email" required/></label>
+<label>Senha<input id="senha" type="password" minlength="6" required/></label>
+<div class="actions">
+<button class="btn" type="submit">Entrar</button>
+<button class="btn ghost" id="openRegister">Criar conta</button>
+</div>
+</form>
+<p class="small"><a href="servicos.html">Ver serviços</a> • <a href="agendar.html">Agendar</a></p>
+</section>
+</main>
+<div id="registerModal" class="modal hidden">
+<div class="modal-content card">
+<h3>Cadastrar</h3>
+<form id="registerForm">
+<label>Nome<input id="rnome" required/></label>
+<label>Email<input id="remail" type="email" required/></label>
+<label>Senha<input id="rsenha" type="password" minlength="6" required/></label>
+<div class="actions">
+<button class="btn" type="submit">Criar</button>
+<button class="btn ghost" type="button" id="closeRegister">Fechar</button>
+</div>
+</form>
+</div>
+</div>
+<script src="js/login.js"></script></body></html>

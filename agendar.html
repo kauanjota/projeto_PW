@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Barbearia Estação Da Vila - Agendar</title><link rel="stylesheet" href="css/style.css"/></head>
+<body>
+<header class="topbar"><h1>Barbearia Estação Da Vila</h1><nav><a href="index.html">Login</a><a href="servicos.html">Serviços</a><a href="admin.html">Admin</a></nav></header>
+<main class="container"><section class="card"><h2>Agendar</h2>
+<form id="agendarForm">
+<label>Serviço<select id="servicoSelect"></select></label>
+<label>Data<input id="data" type="date" required/></label>
+<label>Hora<input id="hora" type="time" required/></label>
+<div class="actions"><button class="btn" type="submit">Confirmar</button></div>
+</form>
+<h3>Seus agendamentos</h3><ul id="listaAgendamentos"></ul>
+</section></main>
+<script src="js/agendar.js"></script></body></html>
